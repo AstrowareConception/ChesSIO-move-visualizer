@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Move Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ChesS-IO Move Visualizer</h1>
+        </header>
+
+        <main>
+            <div id="board-container">
+                <div id="board"></div>
+            </div>
+
+            <aside id="side-panel">
+                <div id="status">
+                    <h2>Infos</h2>
+                    <p>Joueur actif : <span id="current-player">Blanc</span></p>
+                </div>
+
+                <div id="log-container">
+                    <h2>Historique</h2>
+                    <ul id="log"></ul>
+                </div>
+
+                <div id="controls">
+                    <button id="reset-btn">Réinitialiser</button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
